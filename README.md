@@ -20,7 +20,7 @@ A responsive React web app for the Little Lemon restaurant, where guests can res
 ## Setup
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/little-lemon.git
+git clone https://github.com/Lawkush-Kush/little-lemon.git
 cd little-lemon
 npm install
 npm run dev
